@@ -41,6 +41,7 @@ export default function SetupPage({ setUrlFunction }: { setUrlFunction: (url: st
                     value={inputValue}
                     onChangeText={setInputValue}
                     autoCapitalize="none"
+                    keyboardType="url"
                 />
 
                 <TouchableOpacity
